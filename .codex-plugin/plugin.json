@@ -1,0 +1,40 @@
+{
+  "name": "codex-marketing-skills",
+  "version": "0.1.0",
+  "description": "Marketing skills for Codex: product marketing, copywriting, CRO, SEO, ads, analytics, lifecycle, pricing, launch, and growth.",
+  "author": {
+    "name": "Maxence Foulon",
+    "email": "maxence.foulon17@gmail.com",
+    "url": "https://github.com/Takinggg"
+  },
+  "homepage": "https://github.com/Takinggg/codex-marketing-skills",
+  "repository": "https://github.com/Takinggg/codex-marketing-skills",
+  "license": "MIT",
+  "keywords": [
+    "codex",
+    "skills",
+    "marketing",
+    "seo",
+    "copywriting",
+    "cro",
+    "growth"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Codex Marketing Skills",
+    "shortDescription": "Marketing playbooks for Codex.",
+    "longDescription": "A Codex-ready adaptation of Corey Haines' MarketingSkills collection, with 41 skills for product marketing, copywriting, CRO, SEO, ads, analytics, lifecycle, pricing, launch, and growth workflows.",
+    "developerName": "Maxence Foulon",
+    "category": "Productivity",
+    "capabilities": [
+      "Skills",
+      "Marketing",
+      "Write"
+    ],
+    "defaultPrompt": [
+      "Use $product-marketing to create product context.",
+      "Use $copywriting to improve this landing page.",
+      "Use $seo-audit to review this website."
+    ]
+  }
+}
